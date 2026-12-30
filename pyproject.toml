@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "erzyl-score"
+version = "0.1.0"
+description = "scores speech transcripts for Kenyan English, Swahili and Sheng"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+# pinned exactly, since another version could count errors differently
+dependencies = ["jiwer==4.0.0"]
+
+[tool.setuptools]
+packages = ["erzyl_score"]
+
+[tool.setuptools.package-data]
+erzyl_score = ["spelling_map.json"]
