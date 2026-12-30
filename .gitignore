@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Keys
+.env.*
+!.env.example
+
+# Audio in upper or lower case, recordings never go in the repo
+*.[wW][aA][vV]
+*.[mM][pP]3
+*.[mM][pP]4
+*.[mM]4[aA]
+*.[aA][aA][cC]
+*.[fF][lL][aA][cC]
+*.[oO][gG][gG]
+*.[oO][pP][uU][sS]
+*.[aA][mM][rR]
+*.3[gG][pP]
+*.[wW][eE][bB][mM]
+
+# The clips, transcripts, results and site live in a private repo and never go here
+/data/
+/results/
+/scoreboard/
+*.jsonl
